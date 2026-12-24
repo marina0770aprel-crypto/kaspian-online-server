@@ -1,0 +1,1 @@
+{"name":"kaspian-online-server","version":"1.0.0","private":true,"main":"online-server.js","scripts":{"start":"node online-server.js"},"dependencies":{"ws":"^8.18.0"}}
